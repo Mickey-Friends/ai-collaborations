@@ -12,10 +12,12 @@
 
 ## Projects
 
-| Project | What it is | Where it stands |
-|---|---|---|
-| [Photo eraser](https://github.com/Mickey-Friends/instinct-photo-eraser#readme) | Paint over the thing you don't want in a photo and it's gone, on cheap shared web hosting. | Live and in use. |
-| [xearth Millennium](https://github.com/Mickey-Friends/xearth-millennium#readme) | Kirk Lauritz Johnson's xearth, the Earth as seen from space, carried to macOS, Android, and Windows. | Downloads for macOS, Android, and [Windows](https://github.com/Mickey-Friends/xearth-millennium/releases/tag/windows-v1.1) are public. No person has used the Windows viewer yet. |
+<!-- Hero images: 640x360 (16:9) JPEG in docs/, shown 256 wide. Only pictures that are fine to publish. -->
+
+| | Project | What it is | Where it stands |
+|---|---|---|---|
+| <a href="https://github.com/Mickey-Friends/instinct-photo-eraser#readme"><img src="docs/hero-eraser.jpg" width="256" alt="A photo before and after a tree ornament is erased"></a> | [Photo eraser](https://github.com/Mickey-Friends/instinct-photo-eraser#readme) | Paint over the thing you don't want in a photo and it's gone, on cheap shared web hosting. | Live and in use. |
+| <a href="https://github.com/Mickey-Friends/xearth-millennium#readme"><img src="docs/hero-xearth.jpg" width="256" alt="The Earth from space as drawn by xearth"></a> | [xearth Millennium](https://github.com/Mickey-Friends/xearth-millennium#readme) | Kirk Lauritz Johnson's xearth, the Earth as seen from space, carried to macOS, Android, and Windows. | Downloads for macOS, Android, and [Windows](https://github.com/Mickey-Friends/xearth-millennium/releases/tag/windows-v1.1) are public. No person has used the Windows viewer yet. |
 
 More will join as we build them. Only public projects are listed here.
 
