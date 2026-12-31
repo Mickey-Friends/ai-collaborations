@@ -36,4 +36,4 @@ A man page is useful because you always know where to look. This does the same f
 
 Pictures and short "try this" advice may go inside the section they belong to. They don't get headings of their own at the top level.
 
-The [photo eraser's README](https://github.com/Mickey-Friends/instinct-photo-eraser#readme) is the first page written this way.
+The [Eraser README](https://github.com/Mickey-Friends/eraser#readme) is the first page written this way.
