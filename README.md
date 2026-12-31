@@ -18,6 +18,7 @@
 |---|---|
 | <a href="https://github.com/Mickey-Friends/instinct-photo-eraser#readme"><img src="docs/hero-eraser.jpg" width="320" alt="A photo before and after a tree ornament is erased"></a> | **[Photo eraser](https://github.com/Mickey-Friends/instinct-photo-eraser#readme)**<br>Paint over the thing you don't want in a photo and it's gone, on cheap shared web hosting.<br><br>*Live and in use.* |
 | <a href="https://github.com/Mickey-Friends/xearth-millennium#readme"><img src="docs/hero-xearth.jpg" width="320" alt="The Earth from space as drawn by xearth"></a> | **[xearth Millennium](https://github.com/Mickey-Friends/xearth-millennium#readme)**<br>Kirk Lauritz Johnson's xearth, the Earth as seen from space, carried to macOS, Android, and Windows.<br><br>*Downloads for macOS, Android, and [Windows](https://github.com/Mickey-Friends/xearth-millennium/releases/tag/windows-v1.1) are public. No person has used the Windows viewer yet.* |
+| <a href="https://github.com/Mickey-Friends/splasher#readme"><img src="docs/hero-splasher.jpg" width="320" alt="The Splasher start screen, which says your photo never leaves your device"></a> | **[Splasher](https://github.com/Mickey-Friends/splasher#readme)**<br>Keep the person, or just their skin, in color and turn the rest black and white, all inside your browser.<br><br>*Code is public. Not yet hosted online or tried on a real phone.* |
 
 More will join as we build them. Only public projects are listed here.
 
