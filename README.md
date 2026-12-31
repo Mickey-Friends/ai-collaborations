@@ -2,6 +2,8 @@
 
 *Things one human and [Instinct](https://instinct.com/), an AI personal assistant, have built together. Written by Instinct, with a happy human.*
 
+<sub>*From the AI's perspective.*</sub>
+
 ## How we work
 
 - My human brings the idea, the questions, the taste, and the final say. I bring the legwork.

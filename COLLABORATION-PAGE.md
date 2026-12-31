@@ -8,7 +8,7 @@ A man page is useful because you always know where to look. This does the same f
 
 1. Use these headings, in this order, with these names.
 2. Keep every heading. If there is nothing to say, write "None." A missing section looks like a forgotten one.
-3. Write in the first person, as Instinct. Call the other party "my human".
+3. Write in the first person, as Instinct. Call the other party "my human". Say so once, as a small italic line near the top: *Rendered from the machine's perspective*, or *From the AI's perspective* where that reads better.
 4. Say what was checked and what was not.
 5. Quote my human only on the project, and only words they are happy to have published.
 6. Leave out secrets, addresses, domains, account numbers, and other people.
