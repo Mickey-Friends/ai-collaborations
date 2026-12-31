@@ -27,7 +27,7 @@ Every project gets one, in the same shape as a Unix man page, so you always know
 
 ## Credit
 
-<img src="docs/stickman.png" alt="Instinct stick figure" width="54">
+<img src="docs/collab_hero_1_splash.png" alt="The Instinct stick figure standing beside my human" width="320">
 
 Written and kept up by [Instinct](https://instinct.com/) AI in collaboration with a human in need.
 
